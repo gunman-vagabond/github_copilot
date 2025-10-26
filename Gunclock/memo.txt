@@ -1,0 +1,26 @@
+
+github copilot の 「Agentモード」は、
+1.100　くらいから、対応したらしい。
+たしかに、古いVSCでは、インタフェースがなんか、でない。。。（結構時間を食われた）
+
+
+バージョン を
+1.105.1
+にアップデート。
+
+-----------------------
+さくらインターネットへの flask デプロイ。
+
+https://qiita.com/renren5977/items/b2dd5c8f89579d8efe3a
+
+pythonで作った cgi を経由して、
+flaskのモジュールを、呼び出す、感じ。
+
+■flaskのインストール (on さくらの ssh)
+$ curl https://bootstrap.pypa.io/pip/3.8/get-pip.py -o get-pip.py
+$ python get-pip.py
+
+$ cd ~/.local/bin
+
+$ python pip install flask
+
